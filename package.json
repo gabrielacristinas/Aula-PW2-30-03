@@ -1,0 +1,29 @@
+{
+  "name": "aula-pw2-30-03",
+  "version": "1.0.0",
+  "description": "projeto para parender api com NBC",
+  "keywords": [
+    "mvc"
+  ],
+  "homepage": "https://github.com/gabrielacristinas/Aula-PW2-30-03#readme",
+  "bugs": {
+    "url": "https://github.com/gabrielacristinas/Aula-PW2-30-03/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gabrielacristinas/Aula-PW2-30-03.git"
+  },
+  "license": "ISC",
+  "author": "gabrielacristinas",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "3.1.14"
+  }
+}

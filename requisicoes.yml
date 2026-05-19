@@ -10,7 +10,7 @@ collection:
   - url: http://localhost:3000/
     name: Teste da API
     meta:
-      id: req_8922fe23999f4e30a659788b0df65d5f
+      id: req_e33c31e6daf0440aa229e1427860bcc4
       created: 1778539870692
       modified: 1778540019541
       isPrivate: false
@@ -33,7 +33,7 @@ collection:
   - url: http://localhost:3000/users
     name: Listagem de usuários
     meta:
-      id: req_85ee8f1682924e4699f1cb2441a7b5f7
+      id: req_c0b252d6d34f47b88c68577df5bfdbdf
       created: 1778540144126
       modified: 1778540189249
       isPrivate: false
@@ -56,7 +56,7 @@ collection:
   - url: http://localhost:3000/users
     name: Criar usuário
     meta:
-      id: req_99a8689eae98469dac8608e20b65a064
+      id: req_72f87af1efe34c3db2d32ed383155bde
       created: 1778540816844
       modified: 1778541504602
       isPrivate: false
@@ -84,16 +84,39 @@ collection:
         send: true
         store: true
       rebuildPath: true
+  - url: http://localhost:3000/users/400
+    name: Busca Usuário por Id
+    meta:
+      id: req_729ead15b266498284a9f1923d3fee12
+      created: 1779150056369
+      modified: 1779152960445
+      isPrivate: false
+      description: ""
+      sortKey: -1778539870617
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/12.1.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
 cookieJar:
   name: Default Jar
   meta:
     id: jar_99d30891da4bdcebc63947a8fc17f076de878684
-    created: 1778539483848
-    modified: 1778539483848
+    created: 1779142891639
+    modified: 1779142891639
 environments:
   name: Base Environment
   meta:
     id: env_99d30891da4bdcebc63947a8fc17f076de878684
-    created: 1778539483844
-    modified: 1778539483844
+    created: 1779142891637
+    modified: 1779142891637
     isPrivate: false
